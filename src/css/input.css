@@ -1,0 +1,328 @@
+@import "tailwindcss";
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 100;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-Thin.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 100;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-ThinItalic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 200;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-ExtraLight.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 200;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-ExtraLightItalic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 300;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-Light.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 300;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-LightItalic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-Regular.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-Italic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-Medium.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 500;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-MediumItalic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-SemiBold.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 600;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-SemiBoldItalic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-Bold.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 700;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-BoldItalic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 800;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-ExtraBold.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 800;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-ExtraBoldItalic.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: normal;
+	font-weight: 900;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-Black.woff2?v=4.1") format("woff2");
+}
+
+@font-face {
+	font-family: InterDisplay;
+	font-style: italic;
+	font-weight: 900;
+	font-display: swap;
+	src: url("../fonts/InterDisplay-BlackItalic.woff2?v=4.1") format("woff2");
+}
+
+/* Variables */
+@theme {
+	/* Container */
+	--container-padding: 0 16px;
+	--container-max-width: 1328px;
+	/* Fonts */
+	--font-inter: "InterDisplay", sans-serif;
+	--font-chivo: "Chivo Mono", monospace;
+	/* Colors */
+	--color-orange-25: #fffcfb;
+	--color-orange-100: #fdeed7;
+	--color-orange-200: #fad8ae;
+	--color-orange-400: #f29545;
+	--color-orange-500: #ef7a24;
+	--color-orange-600: #e05e16;
+	--color-orange-700: #ba4614;
+	--color-orange-950: #40170a;
+
+	--color-dark: #121212;
+
+	--color-gray-100: #e7e7e7;
+	--color-gray-200: #d1d1d1;
+	--color-gray-300: #b0b0b0;
+	--color-gray-500: #737373;
+	--color-gray-600: #5d5d5d;
+	--color-gray-700: #4f4f4f;
+	--color-gray-900: #3d3d3d;
+	--color-gray-950: #262626;
+
+	--color-blue-50: #f4f7fb;
+	--color-blue-100: #e8eef6;
+	--color-blue-400: #689bc8;
+	--color-blue-950: #162333;
+
+	--title-gradient: 92deg, #f7bc7a -6.88%, #ef7a24 16.81%, #e05e16 36.43%;
+	--left-slider-gradient: 90deg, #162333 22.58%, rgba(22, 35, 51, 0) 88.33%;
+	--right-slider-gradient: 90deg, rgba(22, 35, 51, 0) 0.06%, #162333 86.81%;
+
+	/* Shadows */
+	--shadow-card: 0px 4px 30px 0px rgba(176, 176, 176, 0.15);
+	--shadow-hero-image: -8px 8px 40px 4px rgba(96, 96, 96, 0.15);
+
+	/* Animation */
+	--animate-fadeIn: fadeIn ease 0.3s;
+
+	@keyframes fadeIn {
+		0% {
+			opacity: 0;
+		}
+		100% {
+			opacity: 1;
+		}
+	}
+}
+
+/* Container max-width & paddings */
+@utility container {
+	@apply mx-auto max-w-[var(--container-max-width)] p-[var(--container-padding)];
+}
+
+@layer base {
+	body {
+		@apply font-inter relative;
+	}
+
+	h1 {
+		@apply text-dark text-[42px] leading-[1.1] font-semibold lg:text-[64px];
+	}
+
+	h2 {
+		@apply text-dark text-[32px] leading-[1.2] font-medium md:text-5xl md:leading-[1.2];
+	}
+
+	h3 {
+		@apply text-dark text-2xl leading-[1.2] font-medium md:text-[28px] md:leading-[1.2];
+	}
+
+	h4 {
+		@apply text-dark text-xl font-medium md:text-2xl md:leading-[1.2];
+	}
+
+	p {
+		@apply text-dark;
+	}
+
+	section {
+		@apply py-[60px] md:py-[100px];
+	}
+}
+
+@layer components {
+	.btn {
+		@apply text-dark flex items-center justify-center gap-2 rounded-sm border px-4 py-2 text-center text-base font-medium transition-colors md:max-w-fit;
+	}
+	.input {
+		@apply w-full rounded border border-gray-200 p-2 text-sm text-gray-700;
+	}
+}
+
+@layer utilities {
+	/* Mobile Menu With Drawer */
+	.mobile-menu.open {
+		@apply visible opacity-100;
+	}
+	.btn.btn-secondary {
+		@apply border-gray-500 backdrop-blur-[6px] hover:border-orange-500 hover:text-orange-500 active:border-orange-600 active:bg-orange-200;
+	}
+	.btn.btn-primary {
+		@apply text-dark border-orange-500 bg-orange-500 hover:border-orange-400 hover:bg-orange-400 active:bg-orange-600;
+	}
+	.btn.btn-link {
+		@apply border-0 p-0 text-base font-medium text-orange-600 transition-colors hover:text-orange-400 active:text-orange-700;
+	}
+	.btn.btn-secondary-white {
+		@apply border-white text-white backdrop-blur-[6px] transition-colors hover:border-orange-400 hover:text-orange-400 active:border-orange-600 active:bg-orange-200 active:text-orange-700;
+	}
+}
+
+/* Hide Scrollbal  */
+.scrollbar-hide {
+	scrollbar-width: none; /* Firefox */
+	-ms-overflow-style: none; /* IE 10+ */
+}
+.scrollbar-hide::-webkit-scrollbar {
+	display: none; /* Chrome, Safari */
+}
+
+/* Slider Pagination * Arrows */
+.success-stories-swiper-pagination .swiper-pagination-bullet {
+	width: 12px;
+	height: 12px;
+	background: #f7bc7a;
+	transition: all 0.34s;
+}
+.success-stories-swiper-pagination
+	.swiper-pagination-bullet.swiper-pagination-bullet-active {
+	width: 36px;
+	border-radius: 14px;
+	background: #ef7a24;
+}
+
+/* Range Input */
+input[type="range"] {
+	-webkit-appearance: none;
+	width: 100%;
+	height: 24px; /* enough to fit the thumb */
+	background: transparent;
+	position: relative;
+	z-index: 0;
+	display: flex;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	height: 24px;
+	width: 24px;
+	border-radius: 9999px;
+	background: #457fb2;
+	cursor: pointer;
+	position: relative;
+	margin-top: 0px;
+	z-index: 20;
+}
+
+input[type="range"]::-moz-range-thumb {
+	height: 24px;
+	width: 24px;
+	border: none;
+	border-radius: 9999px;
+	background: #457fb2;
+	cursor: pointer;
+	position: relative;
+	z-index: 20;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+	background: transparent;
+}
+
+input[type="range"]::-moz-range-track {
+	background: transparent;
+}

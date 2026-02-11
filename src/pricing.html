@@ -1,0 +1,2615 @@
+<!doctype html>
+<html lang="en" class="h-full scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>catcher</title>
+
+		<!-- Styles -->
+		<link rel="stylesheet" href="./css/output.css" />
+
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+
+		<!-- Swiper Slider -->
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+		/>
+	</head>
+	<body class="relative h-full scroll-smooth">
+		<div class="wrapper flex min-h-full flex-col">
+			<!-- Header -->
+			<div class="relative" id="top">
+				<!-- Darkblue Header -->
+				<div class="hidden bg-blue-950 py-2 md:flex">
+					<div class="container">
+						<nav class="z-10 flex justify-end">
+							<ul class="animate-fadeIn flex items-center gap-8">
+								<!-- Resources -->
+								<li class="group relative text-sm font-medium text-white">
+									<a
+										href="#"
+										class="flex items-center gap-1 group-hover:text-orange-500"
+									>
+										<span>Resources</span>
+										<svg
+											xmlns="http://www.w3.org/2000/svg"
+											width="16"
+											height="16"
+											viewBox="0 0 16 16"
+											fill="none"
+											class="transition-transform group-hover:rotate-180"
+										>
+											<path
+												class="group-hover:fill-orange-500"
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M2.95388 5.6746C3.13359 5.46494 3.44924 5.44066 3.6589 5.62037L8.00017 9.34146L12.3414 5.62037C12.5511 5.44066 12.8668 5.46494 13.0465 5.6746C13.2262 5.88427 13.2019 6.19992 12.9922 6.37963L8.32557 10.3796C8.13832 10.5401 7.86202 10.5401 7.67478 10.3796L3.00811 6.37963C2.79845 6.19992 2.77417 5.88427 2.95388 5.6746Z"
+												fill="white"
+											/>
+										</svg>
+
+										<ul
+											class="invisible absolute top-full left-0 z-20 min-w-max bg-blue-950 opacity-0 shadow-sm transition-all group-hover:visible group-hover:pt-2 group-hover:opacity-100"
+										>
+											<li class="px-3 py-2">
+												<a
+													class="text-sm font-medium text-white hover:text-orange-500"
+													href="#"
+												>
+													Resource 1
+												</a>
+											</li>
+											<li class="px-3 py-2">
+												<a
+													class="text-sm font-medium text-white hover:text-orange-500"
+													href="#"
+												>
+													Resource 2
+												</a>
+											</li>
+											<li class="px-3 py-2">
+												<a
+													class="text-sm font-medium text-white hover:text-orange-500"
+													href="#"
+												>
+													Resource 3
+												</a>
+											</li>
+										</ul>
+									</a>
+								</li>
+
+								<!-- Contact -->
+								<li
+									class="text-sm font-medium text-white hover:text-orange-500"
+								>
+									<a href="#">
+										<span>Contact</span>
+									</a>
+								</li>
+
+								<!-- Login -->
+								<li
+									class="text-sm font-medium text-white hover:text-orange-500"
+								>
+									<a href="#">
+										<span>Login</span>
+									</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+				</div>
+
+				<!-- Main Header -->
+				<header class="relative z-10 bg-white py-4 lg:py-0">
+					<div class="container">
+						<div class="flex items-center justify-between">
+							<a href="#">
+								<img
+									class="w-[142px]"
+									src="./images/global/logo.png"
+									alt="logo"
+								/>
+							</a>
+
+							<!-- Desktop menu -->
+							<nav id="menu" class="z-10 hidden py-4 lg:flex">
+								<ul class="flex items-center gap-6">
+									<!-- Why Catcher24? -->
+									<li class="group/link active">
+										<a
+											href="#"
+											class="relative py-2 text-sm font-medium text-gray-950 transition-colors group-[.active]/link:text-orange-500 after:pointer-events-none after:absolute after:-bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom after:scale-0 after:bg-orange-500 after:transition-transform group-[.active]/link:after:scale-100 hover:text-orange-500"
+										>
+											<span>Why Catcher24?</span>
+										</a>
+									</li>
+
+									<!-- What You Get -->
+									<li class="group/link cursor-pointer py-2">
+										<div
+											class="relative flex items-center gap-2 after:pointer-events-none after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:w-full after:origin-bottom after:scale-0 after:bg-orange-500 after:transition-transform"
+										>
+											<span
+												class="pointer-events-none text-sm font-medium text-gray-950 transition-colors group-hover/link:text-orange-500"
+											>
+												What You Get
+											</span>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="16"
+												height="16"
+												viewBox="0 0 16 16"
+												fill="none"
+												class="pointer-events-none transition-transform group-hover/link:rotate-180"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M2.95363 5.67461C3.13334 5.46494 3.44899 5.44066 3.65866 5.62037L7.99993 9.34146L12.3412 5.62037C12.5509 5.44066 12.8665 5.46494 13.0462 5.67461C13.2259 5.88427 13.2017 6.19992 12.992 6.37963L8.32532 10.3796C8.13808 10.5401 7.86178 10.5401 7.67453 10.3796L3.00787 6.37963C2.7982 6.19992 2.77392 5.88427 2.95363 5.67461Z"
+													fill="#262626"
+													class="group-hover/link:fill-orange-500"
+												/>
+											</svg>
+
+											<!-- Submenu | Dropdown -->
+											<!-- invisible opacity-0 -->
+											<div
+												class="invisible fixed top-[106px] left-0 -z-10 w-full rounded-lg opacity-0 transition-all group-hover/link:visible group-hover/link:block group-hover/link:opacity-100 after:absolute after:-top-6 after:left-0 after:h-6 after:w-full after:bg-transparent"
+											>
+												<div class="flex w-full items-stretch">
+													<div
+														class="flex w-full max-w-[402px] cursor-default flex-col justify-center space-y-2 bg-blue-100 p-6"
+													>
+														<p class="text-2xl font-medium">What You Get</p>
+														<p class="text-gray-700">
+															External and web app vulnerability scanning that
+															detects, prioritizes, and helps you eliminate
+															security risks in one simple dashboard.
+														</p>
+													</div>
+													<div>
+														<ul
+															class="flex h-full w-full flex-wrap items-center gap-x-10 gap-y-3 bg-white p-6"
+														>
+															<li>
+																<a
+																	class="group/sublink flex max-w-fit flex-col space-y-3 rounded-sm border border-transparent p-3 hover:border-gray-100 hover:bg-blue-50"
+																	href="#"
+																>
+																	<div
+																		class="flex size-6 items-center justify-center rounded-sm border border-gray-100"
+																	>
+																		<img
+																			src="./images/icons/scanner.svg"
+																			alt="icon"
+																		/>
+																	</div>
+
+																	<p class="text-sm font-medium">
+																		External Vulnerability Scanner
+																	</p>
+																</a>
+															</li>
+															<li>
+																<a
+																	class="group/sublink flex max-w-fit flex-col space-y-3 rounded-sm border border-transparent p-3 hover:border-gray-100 hover:bg-blue-50"
+																	href="#"
+																>
+																	<div
+																		class="flex size-6 items-center justify-center rounded-sm border border-gray-100"
+																	>
+																		<img
+																			src="./images/icons/scanner-2.svg"
+																			alt="icon"
+																		/>
+																	</div>
+
+																	<p class="text-sm font-medium">
+																		Web application Vulnerability Scanner
+																	</p>
+																</a>
+															</li>
+															<li>
+																<a
+																	class="group/sublink flex max-w-fit flex-col space-y-3 rounded-sm border border-transparent p-3 hover:border-gray-100 hover:bg-blue-50"
+																	href="#"
+																>
+																	<div
+																		class="flex size-6 items-center justify-center rounded-sm border border-gray-100"
+																	>
+																		<img
+																			src="./images/icons/clipboard.svg"
+																			alt="icon"
+																		/>
+																	</div>
+
+																	<p class="text-sm font-medium">
+																		Reporting & Compliance Dashboard
+																	</p>
+																</a>
+															</li>
+														</ul>
+													</div>
+												</div>
+											</div>
+										</div>
+									</li>
+
+									<!-- How It Works -->
+									<li class="group/link cursor-pointer py-2">
+										<div
+											class="relative flex items-center gap-2 after:pointer-events-none after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:w-full after:origin-bottom after:scale-0 after:bg-orange-500 after:transition-transform"
+										>
+											<span
+												class="pointer-events-none text-sm font-medium text-gray-950 transition-colors group-hover/link:text-orange-500"
+											>
+												How It Works
+											</span>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="16"
+												height="16"
+												viewBox="0 0 16 16"
+												fill="none"
+												class="pointer-events-none transition-transform group-hover/link:rotate-180"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M2.95363 5.67461C3.13334 5.46494 3.44899 5.44066 3.65866 5.62037L7.99993 9.34146L12.3412 5.62037C12.5509 5.44066 12.8665 5.46494 13.0462 5.67461C13.2259 5.88427 13.2017 6.19992 12.992 6.37963L8.32532 10.3796C8.13808 10.5401 7.86178 10.5401 7.67453 10.3796L3.00787 6.37963C2.7982 6.19992 2.77392 5.88427 2.95363 5.67461Z"
+													fill="#262626"
+													class="group-hover/link:fill-orange-500"
+												/>
+											</svg>
+
+											<!-- Submenu | Dropdown -->
+											<!-- invisible opacity-0 -->
+											<div
+												class="invisible fixed top-[106px] left-0 -z-10 w-full rounded-lg opacity-0 transition-all group-hover/link:visible group-hover/link:block group-hover/link:opacity-100 after:absolute after:-top-6 after:left-0 after:h-6 after:w-full after:bg-transparent"
+											>
+												<div class="flex w-full items-stretch">
+													<div
+														class="flex w-full max-w-[402px] cursor-default flex-col justify-center space-y-2 bg-blue-100 p-6"
+													>
+														<p class="text-2xl font-medium">How It Works</p>
+														<p class="text-gray-700">
+															External and web app vulnerability scanning that
+															detects, prioritizes, and helps you eliminate
+															security risks in one simple dashboard.
+														</p>
+													</div>
+													<div>
+														<ul
+															class="flex h-full w-full flex-wrap items-center gap-x-10 gap-y-3 bg-white p-6"
+														>
+															<li>
+																<a
+																	class="group/sublink flex max-w-fit flex-col space-y-3 rounded-sm border border-transparent p-3 hover:border-gray-100 hover:bg-blue-50"
+																	href="#"
+																>
+																	<div
+																		class="flex size-6 items-center justify-center rounded-sm border border-gray-100"
+																	>
+																		<img
+																			src="./images/icons/scanner.svg"
+																			alt="icon"
+																		/>
+																	</div>
+
+																	<p class="text-sm font-medium">
+																		External Vulnerability Scanner
+																	</p>
+																</a>
+															</li>
+															<li>
+																<a
+																	class="group/sublink flex max-w-fit flex-col space-y-3 rounded-sm border border-transparent p-3 hover:border-gray-100 hover:bg-blue-50"
+																	href="#"
+																>
+																	<div
+																		class="flex size-6 items-center justify-center rounded-sm border border-gray-100"
+																	>
+																		<img
+																			src="./images/icons/scanner-2.svg"
+																			alt="icon"
+																		/>
+																	</div>
+
+																	<p class="text-sm font-medium">
+																		Web application Vulnerability Scanner
+																	</p>
+																</a>
+															</li>
+															<li>
+																<a
+																	class="group/sublink flex max-w-fit flex-col space-y-3 rounded-sm border border-transparent p-3 hover:border-gray-100 hover:bg-blue-50"
+																	href="#"
+																>
+																	<div
+																		class="flex size-6 items-center justify-center rounded-sm border border-gray-100"
+																	>
+																		<img
+																			src="./images/icons/clipboard.svg"
+																			alt="icon"
+																		/>
+																	</div>
+
+																	<p class="text-sm font-medium">
+																		Reporting & Compliance Dashboard
+																	</p>
+																</a>
+															</li>
+														</ul>
+													</div>
+												</div>
+											</div>
+										</div>
+									</li>
+
+									<!-- Partner Add-ons -->
+									<li class="group/link">
+										<a
+											href="#"
+											class="relative py-2 text-sm font-medium text-gray-950 transition-colors group-[.active]/link:text-orange-500 after:pointer-events-none after:absolute after:-bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom after:scale-0 after:bg-orange-500 after:transition-transform group-[.active]/link:after:scale-100 hover:text-orange-500"
+										>
+											<span>Partner Add-ons</span>
+										</a>
+									</li>
+
+									<!-- Pricing -->
+									<li class="group/link">
+										<a
+											href="#"
+											class="relative py-2 text-sm font-medium text-gray-950 transition-colors group-[.active]/link:text-orange-500 after:pointer-events-none after:absolute after:-bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom after:scale-0 after:bg-orange-500 after:transition-transform group-[.active]/link:after:scale-100 hover:text-orange-500"
+										>
+											<span>Pricing</span>
+										</a>
+									</li>
+								</ul>
+							</nav>
+
+							<!-- Search & Select & Buttons-->
+							<div class="hidden shrink-0 items-center gap-8 lg:flex">
+								<!-- Select & Search -->
+								<div class="items-center gap-4 lg:flex">
+									<!-- Select -->
+									<div
+										class="relative flex w-full min-w-11 justify-between gap-1"
+									>
+										<div
+											id="lang-select"
+											class="group/select select-trigger flex cursor-pointer items-center justify-between gap-1 transition duration-300 ease-in-out"
+										>
+											<!-- Label -->
+											<span
+												id="lang-select-selected-option"
+												class="text-dark text-sm group-[.open]/select:text-orange-700"
+											>
+												EN
+											</span>
+
+											<!-- Icon -->
+											<div class="select-arrow-icon">
+												<svg
+													class="transition-transform group-[.open]/select:rotate-180"
+													xmlns="http://www.w3.org/2000/svg"
+													width="16"
+													height="16"
+													viewBox="0 0 16 16"
+													fill="none"
+												>
+													<path
+														class="group-[.open]/select:fill-orange-700"
+														fill-rule="evenodd"
+														clip-rule="evenodd"
+														d="M2.95363 5.67461C3.13334 5.46494 3.44899 5.44066 3.65866 5.62037L7.99993 9.34146L12.3412 5.62037C12.5509 5.44066 12.8665 5.46494 13.0462 5.67461C13.2259 5.88427 13.2017 6.19992 12.992 6.37963L8.32532 10.3796C8.13808 10.5401 7.86178 10.5401 7.67453 10.3796L3.00787 6.37963C2.7982 6.19992 2.77392 5.88427 2.95363 5.67461Z"
+														fill="#262626"
+													/>
+												</svg>
+											</div>
+										</div>
+										<div
+											id="lang-select-options"
+											class="absolute top-full z-10 hidden min-w-[60px] transform overflow-hidden rounded-sm border border-gray-100 bg-white transition-all duration-300 ease-in-out"
+										>
+											<ul class="grid">
+												<li
+													class="option text-dark cursor-pointer px-2 py-1 text-center text-sm font-medium hover:bg-blue-50"
+												>
+													EN
+												</li>
+												<li
+													class="option text-dark cursor-pointer px-2 py-1 text-center text-sm font-medium hover:bg-blue-50"
+												>
+													FR
+												</li>
+											</ul>
+										</div>
+									</div>
+
+									<!-- Search -->
+									<button
+										class="hover:bg-orange-25 flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-sm border-none bg-transparent transition-colors active:bg-orange-100"
+									>
+										<img
+											class="w-[14px]"
+											src="./images/icons/search.svg"
+											alt="search"
+										/>
+									</button>
+								</div>
+
+								<!-- Buttons -->
+								<div class="hidden gap-3 xl:flex">
+									<a href="#" class="btn btn-secondary">Product Demo</a>
+									<a href="#" class="btn btn-primary">
+										Try Catcher It’s Free
+										<img
+											src="./images/icons/arrow-right-button.svg"
+											alt="arrow"
+										/>
+									</a>
+								</div>
+							</div>
+
+							<!--  Mobile menu -->
+							<div
+								id="mobile-menu"
+								class="mobile-menu group invisible fixed top-0 left-0 z-20 h-full w-full opacity-0 transition-all"
+							>
+								<div
+									class="relative flex h-full w-full flex-col overflow-auto bg-white p-4 pb-[60px] transition-all duration-300"
+								>
+									<!-- Image Pattenr -->
+									<img
+										class="absolute top-20 left-0 w-full"
+										src="./images/global/mobile-menu-pattern.svg"
+										alt="Pattenr"
+									/>
+									<!-- Logo & Search -->
+									<div class="flex items-center justify-between pr-14">
+										<a href="./index.html">
+											<img
+												class="w-[142px]"
+												src="./images/global/logo.png"
+												alt="logo"
+											/>
+										</a>
+
+										<button>
+											<img src="./images/icons/search.svg" alt="search" />
+										</button>
+									</div>
+
+									<!-- Menu -->
+									<nav class="mt-20 shrink-0">
+										<ul class="space-y-7">
+											<!-- Why Catcher24? -->
+											<li>
+												<a
+													href="#"
+													class="menu-link text-dark text-xl font-medium"
+												>
+													Why Catcher24?
+												</a>
+											</li>
+
+											<!-- What You Get-->
+											<li class="with-submenu menu-link group relative">
+												<div class="flex flex-col">
+													<!-- Submenu Trigger -->
+													<button
+														class="submenu-trigger flex items-center gap-2"
+													>
+														<!-- Text -->
+														<span
+															class="text-dark pointer-events-none text-xl font-medium group-[.active]:text-orange-700"
+														>
+															What You Get
+														</span>
+
+														<!-- Icon -->
+														<svg
+															class="pointer-events-none transition-transform group-[.active]:rotate-180"
+															xmlns="http://www.w3.org/2000/svg"
+															width="24"
+															height="24"
+															viewBox="0 0 24 24"
+															fill="none"
+														>
+															<path
+																class="group-[.active]:fill-orange-700"
+																fill-rule="evenodd"
+																clip-rule="evenodd"
+																d="M4.43057 8.5119C4.70014 8.19741 5.17361 8.16099 5.48811 8.43056L12 14.0122L18.5119 8.43056C18.8264 8.16099 19.2999 8.19741 19.5695 8.51191C19.839 8.8264 19.8026 9.29987 19.4881 9.56944L12.4881 15.5694C12.2072 15.8102 11.7928 15.8102 11.5119 15.5694L4.51192 9.56944C4.19743 9.29987 4.161 8.8264 4.43057 8.5119Z"
+																fill="#262626"
+															/>
+														</svg>
+													</button>
+
+													<!-- Submenu Content -->
+													<div
+														class="submenu grid grid-rows-[0fr] transition-all duration-500 group-[.active]:mt-6 group-[.active]:grid-rows-[1fr]"
+													>
+														<div class="overflow-hidden">
+															<ul class="space-y-5">
+																<li>
+																	<a
+																		href="#"
+																		class="text-lg font-medium text-gray-700"
+																	>
+																		External Vulnerability Scanner
+																	</a>
+																</li>
+																<li>
+																	<a
+																		href="#"
+																		class="text-lg font-medium text-gray-700"
+																	>
+																		Web application Vulnerability Scanner
+																	</a>
+																</li>
+																<li>
+																	<a
+																		href="#"
+																		class="text-lg font-medium text-gray-700"
+																	>
+																		Reporting & Compliance
+																	</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+												</div>
+											</li>
+
+											<!-- How It Works -->
+											<li class="with-submenu menu-link group relative">
+												<div class="flex flex-col">
+													<!-- Submenu Trigger -->
+													<button
+														class="submenu-trigger flex items-center gap-2"
+													>
+														<!-- Text -->
+														<span
+															class="text-dark pointer-events-none text-xl font-medium group-[.active]:text-orange-700"
+														>
+															How It Works
+														</span>
+
+														<!-- Icon -->
+														<svg
+															class="pointer-events-none transition-transform group-[.active]:rotate-180"
+															xmlns="http://www.w3.org/2000/svg"
+															width="24"
+															height="24"
+															viewBox="0 0 24 24"
+															fill="none"
+														>
+															<path
+																class="group-[.active]:fill-orange-700"
+																fill-rule="evenodd"
+																clip-rule="evenodd"
+																d="M4.43057 8.5119C4.70014 8.19741 5.17361 8.16099 5.48811 8.43056L12 14.0122L18.5119 8.43056C18.8264 8.16099 19.2999 8.19741 19.5695 8.51191C19.839 8.8264 19.8026 9.29987 19.4881 9.56944L12.4881 15.5694C12.2072 15.8102 11.7928 15.8102 11.5119 15.5694L4.51192 9.56944C4.19743 9.29987 4.161 8.8264 4.43057 8.5119Z"
+																fill="#262626"
+															/>
+														</svg>
+													</button>
+
+													<!-- Submenu Content -->
+													<div
+														class="submenu grid grid-rows-[0fr] transition-all duration-500 group-[.active]:mt-6 group-[.active]:grid-rows-[1fr]"
+													>
+														<div class="overflow-hidden">
+															<ul class="space-y-5">
+																<li>
+																	<a
+																		href="#"
+																		class="text-lg font-medium text-gray-700"
+																	>
+																		External Vulnerability Scanner
+																	</a>
+																</li>
+																<li>
+																	<a
+																		href="#"
+																		class="text-lg font-medium text-gray-700"
+																	>
+																		Web application Vulnerability Scanner
+																	</a>
+																</li>
+																<li>
+																	<a
+																		href="#"
+																		class="text-lg font-medium text-gray-700"
+																	>
+																		Reporting & Compliance
+																	</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+												</div>
+											</li>
+
+											<!-- Pricing -->
+											<li>
+												<a
+													href="#"
+													class="menu-link text-dark text-xl font-medium"
+												>
+													Pricing
+												</a>
+											</li>
+
+											<!-- Resources -->
+											<li>
+												<a
+													href="#"
+													class="menu-link text-dark text-xl font-medium"
+												>
+													Resources
+												</a>
+											</li>
+
+											<!-- Contact -->
+											<li>
+												<a
+													href="#"
+													class="menu-link text-dark text-xl font-medium"
+												>
+													Contact
+												</a>
+											</li>
+										</ul>
+									</nav>
+
+									<!-- Select -->
+									<div
+										class="relative mt-7 flex w-full min-w-[60px] justify-between gap-2"
+									>
+										<div
+											id="lang-select"
+											class="group/select select-trigger flex cursor-pointer items-center justify-between gap-2 transition duration-300 ease-in-out"
+										>
+											<!-- Label -->
+											<span
+												id="lang-select-selected-option"
+												class="text-dark text-xl font-medium group-[.open]/select:text-orange-700"
+											>
+												EN
+											</span>
+
+											<!-- Icon -->
+											<div class="select-arrow-icon">
+												<svg
+													class="transition-transform group-[.open]/select:rotate-180"
+													xmlns="http://www.w3.org/2000/svg"
+													width="24"
+													height="24"
+													viewBox="0 0 24 24"
+													fill="none"
+												>
+													<path
+														class="group-[.open]/select:fill-orange-700"
+														fill-rule="evenodd"
+														clip-rule="evenodd"
+														d="M4.43057 8.5119C4.70014 8.19741 5.17361 8.16099 5.48811 8.43056L12 14.0122L18.5119 8.43056C18.8264 8.16099 19.2999 8.19741 19.5695 8.51191C19.839 8.8264 19.8026 9.29987 19.4881 9.56944L12.4881 15.5694C12.2072 15.8102 11.7928 15.8102 11.5119 15.5694L4.51192 9.56944C4.19743 9.29987 4.161 8.8264 4.43057 8.5119Z"
+														fill="#262626"
+													/>
+												</svg>
+											</div>
+										</div>
+										<div
+											id="lang-select-options"
+											class="absolute top-full z-10 hidden min-w-[60px] transform overflow-hidden rounded-sm border border-gray-100 bg-white transition-all duration-300 ease-in-out"
+										>
+											<ul class="grid">
+												<li
+													class="option text-dark cursor-pointer p-2 text-center text-xl font-medium hover:bg-blue-50"
+												>
+													EN
+												</li>
+												<li
+													class="option text-dark cursor-pointer p-2 text-center text-xl font-medium hover:bg-blue-50"
+												>
+													FR
+												</li>
+											</ul>
+										</div>
+									</div>
+
+									<!-- Buttons -->
+									<div class="mt-auto flex flex-col gap-3 pt-7">
+										<a href="#" class="btn btn-secondary">Login</a>
+										<a href="#" class="btn btn-secondary">Product Demo</a>
+										<a href="#" class="btn btn-primary">
+											Try Catcher It’s Free
+											<img
+												src="./images/icons/arrow-right-button.svg"
+												alt="arrow"
+											/>
+										</a>
+									</div>
+								</div>
+							</div>
+
+							<!-- Burger Button -->
+							<button
+								id="burger"
+								class="group relative z-20 block h-8 w-8 lg:hidden"
+							>
+								<span
+									class="bg-dark absolute top-2 left-0 flex h-[2px] w-6 rounded-full transition-transform group-[.active]:translate-y-2 group-[.active]:rotate-45 group-[.active]:bg-black"
+								></span>
+								<span
+									class="bg-dark absolute top-1/2 left-0 flex h-[2px] w-6 translate-x-0 -translate-y-1/2 rounded-full transition-transform group-[.active]:opacity-0"
+								></span>
+								<span
+									class="bg-dark absolute bottom-2 left-0 flex h-[2px] w-6 rounded-full transition-transform group-[.active]:-translate-y-[6px] group-[.active]:-rotate-45 group-[.active]:bg-black"
+								></span>
+							</button>
+						</div>
+					</div>
+				</header>
+			</div>
+
+			<!-- Main Content -->
+			<main class="flex-auto overflow-hidden">
+				<!-- [START] New Content -->
+				<!-- Vector Image -->
+				<div class="relative z-0 mx-auto max-w-[1440px]">
+					<!-- Hero Vector -->
+					<img
+						class="absolute top-[120px] left-[-600px] -z-10 max-w-[1200px] md:top-0 md:left-[-300px] lg:left-0 xl:top-[-220px] xl:left-[160px] 2xl:left-[140px]"
+						src="./images/web-app-scanner/hero-vector.svg"
+						alt="hero vector"
+					/>
+				</div>
+				<!-- Hero & Pricing -->
+				<div class="relative">
+					<!-- Hero -->
+					<section class="md:py-20">
+						<div class="container">
+							<!-- Title & TExt -->
+							<div
+								class="mx-auto flex w-full max-w-[750px] flex-col items-center space-y-6"
+							>
+								<h1 class="text-center font-medium">
+									<span
+										class="bg-linear-(--title-gradient) bg-clip-text text-transparent"
+									>
+										Simple and Affordable
+									</span>
+									Cybersecurity
+								</h1>
+
+								<p class="text-center text-gray-700 md:text-lg">
+									Find the right Catcher24 plan to meet your organization’s
+									security needs. With flexible options, select the number of
+									targets to see which package suits you best. Catcher24’s plans
+									are designed to scale with you, providing reliable, affordable
+									security solutions for digital asset protection at every
+									level.
+								</p>
+							</div>
+						</div>
+					</section>
+
+					<!-- Pricing -->
+					<section class="pt-0">
+						<div class="container">
+							<div class="space-y-6">
+								<!-- Price -->
+								<div
+									class="space-y-8 rounded-lg border border-gray-100 bg-white p-6"
+								>
+									<!-- Title & Text -->
+									<div class="space-y-4">
+										<h4>How many scan targets do you need?</h4>
+										<div class="flex items-center gap-2">
+											<img src="./images/icons/info-icon.svg" alt="info icon" />
+											<p class="text-sm text-gray-700 md:text-base">
+												Includes any active/live IP address, website, or
+												hostname
+											</p>
+										</div>
+									</div>
+
+									<!-- Form -->
+									<form
+										action="#"
+										class="z-0 flex flex-col gap-16 md:flex-row md:items-center md:justify-between md:gap-6"
+									>
+										<!-- Range Slider -->
+										<div
+											class="flex max-w-[500px] flex-col gap-6 md:flex-1 md:flex-row md:items-center md:gap-8 lg:max-w-[600px]"
+										>
+											<label
+												for="targets"
+												class="my-auto flex items-center gap-2 md:shrink-0"
+											>
+												<span class="text-sm font-medium text-gray-700">
+													Scan targets:
+												</span>
+												<input
+													type="text"
+													class="input max-w-14"
+													name="targets"
+													id="targets"
+												/>
+											</label>
+											<div class="flex w-full items-center gap-4">
+												<p class="text-dark text-base font-semibold">5</p>
+												<div class="relative flex w-full flex-1">
+													<!-- Track Background -->
+													<div
+														class="absolute top-1/2 z-0 h-2 w-full -translate-y-1/2 transform overflow-hidden rounded-full bg-[#E8EEF6]"
+													>
+														<div
+															id="range-fill"
+															class="h-full w-full bg-[#457FB2]"
+														></div>
+													</div>
+
+													<!-- Range Input -->
+													<input
+														id="range"
+														type="range"
+														min="0"
+														max="300"
+														value="25"
+														class="relative z-0 w-full appearance-none"
+													/>
+												</div>
+												<p class="text-dark text-base font-semibold">300</p>
+											</div>
+										</div>
+
+										<!-- Price Tabs -->
+										<div
+											class="w-full max-w-full rounded-lg border border-gray-100 p-1 md:max-w-[240px] lg:max-w-[384px] lg:shrink-0"
+										>
+											<div
+												class="toggle-container relative grid max-w-full grid-cols-2 items-center rounded bg-white md:max-w-[240px] lg:max-w-[384px]"
+											>
+												<!-- Tooltip -->
+												<div
+													class="bg-orange-25 absolute -top-[26px] right-1 z-0 flex items-center gap-[6px] rounded-sm border border-orange-200 px-2 py-1 min-[374px]:right-4 md:right-1 lg:right-10"
+												>
+													<img
+														class="w-5"
+														src="./images/global/cmall-logo.svg"
+														alt="small logo"
+													/>
+													<p
+														class="text-center text-sm font-medium text-orange-700"
+													>
+														Save 20%
+													</p>
+												</div>
+												<input
+													type="checkbox"
+													id="toggle"
+													class="absolute h-full w-full cursor-pointer opacity-0"
+												/>
+												<div
+													class="toggle-bg absolute h-full rounded bg-[#CBDCEC] transition-all"
+												></div>
+												<label
+													for="toggle"
+													class="toggle-label group z-0 cursor-pointer px-4 py-[6px] text-center"
+												>
+													<span
+														class="group-[.active]:text-dark text-lg leading-none font-medium text-[#888] select-none"
+													>
+														Monthly
+													</span>
+												</label>
+												<label
+													for="toggle"
+													class="toggle-label group z-0 cursor-pointer px-4 py-[6px] text-center"
+												>
+													<span
+														class="group-[.active]:text-dark text-lg leading-none font-medium text-[#888] select-none"
+													>
+														Yearly
+													</span>
+												</label>
+											</div>
+										</div>
+									</form>
+								</div>
+
+								<!-- Price Cards -->
+								<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+									<!-- Price Card -->
+									<div
+										class="space-y-8 rounded-lg border border-gray-100 bg-white p-6 md:pt-[68px]"
+									>
+										<!-- Header -->
+										<div class="flex flex-col items-center gap-7">
+											<div class="flex flex-col items-center gap-3">
+												<h3 class="text-center font-medium">Basic</h3>
+												<p class="text-center text-gray-700">
+													On-demand vulnerability scans
+												</p>
+											</div>
+
+											<div class="flex flex-col items-center gap-3">
+												<p class="text-gray-700">
+													<span
+														class="text-dark text-[32px] leading-[1.2] font-semibold md:text-4xl"
+													>
+														€ 40,00
+													</span>
+													/ month
+												</p>
+
+												<div class="flex items-center gap-1">
+													<img
+														src="./images/icons/target-icon.svg"
+														alt="target icon"
+													/>
+													<p class="text-sm text-gray-700">
+														For 23 scan targets
+													</p>
+												</div>
+											</div>
+										</div>
+
+										<!-- Buttons -->
+										<div class="space-y-3">
+											<a href="#" class="btn btn-secondary max-w-full">
+												Get Started
+											</a>
+										</div>
+
+										<!-- List -->
+										<ul class="space-y-3">
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">Start scanning now!</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													No set-up or hidden fees
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													Max scan targets: 
+													<span class="text-dark font-semibold">100</span>
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													Unlimited on-demand scans
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													24/7 dashboard & insights
+												</p>
+											</li>
+										</ul>
+									</div>
+									<!-- Price Card -->
+									<div
+										class="space-y-8 rounded-lg border-2 border-orange-200 bg-white pt-0 pb-6"
+									>
+										<!-- Badge -->
+										<div
+											class="flex items-center justify-center bg-orange-200 px-4 py-3 text-center text-sm font-medium text-orange-950"
+										>
+											Recommended
+										</div>
+
+										<!-- Header -->
+										<div class="-mt-2 flex flex-col items-center gap-7 px-6">
+											<div class="flex flex-col items-center gap-3">
+												<div class="flex items-center gap-5">
+													<h3 class="text-center font-medium">Premium</h3>
+													<div
+														class="bg-orange-25 flex items-center gap-[6px] rounded-sm border border-orange-200 px-2 py-1"
+													>
+														<p
+															class="text-center text-sm font-medium text-orange-700"
+														>
+															Free 10 day trial
+														</p>
+													</div>
+												</div>
+												<p class="text-center text-gray-700">
+													Automatically scan for vulnerabilities
+												</p>
+											</div>
+
+											<div class="flex flex-col items-center gap-3">
+												<p class="text-gray-700">
+													<span
+														class="text-dark text-[32px] leading-[1.2] font-semibold md:text-4xl"
+													>
+														€ 55,00
+													</span>
+													/ month
+												</p>
+
+												<div class="flex items-center gap-1">
+													<img
+														src="./images/icons/target-icon.svg"
+														alt="target icon"
+													/>
+													<p class="text-sm text-gray-700">
+														For 23 scan targets
+													</p>
+												</div>
+											</div>
+										</div>
+
+										<!-- Buttons -->
+										<div class="space-y-3 px-6">
+											<a href="#" class="btn btn-primary max-w-full">
+												Get Started
+											</a>
+											<a href="#" class="btn btn-secondary max-w-full">
+												Try Now for Free
+											</a>
+										</div>
+
+										<!-- List -->
+										<ul class="space-y-3 px-6">
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">Start scanning now!</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													No set-up or hidden fees
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													Max scan targets: 
+													<span class="text-dark font-semibold">100</span>
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													Unlimited on-demand scans
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													24/7 dashboard & insights
+												</p>
+											</li>
+										</ul>
+									</div>
+									<!-- Price Card -->
+									<div
+										class="space-y-8 rounded-lg border border-gray-100 bg-white p-6 md:col-span-2 md:pt-[68px] lg:col-span-1"
+									>
+										<!-- Header -->
+										<div
+											class="flex flex-col items-center gap-7 md:min-h-[172px]"
+										>
+											<div class="flex flex-col items-center gap-3">
+												<h3 class="text-center font-medium">Custom</h3>
+												<p class="text-center text-gray-700">
+													For more details, contact us to discuss your goals
+												</p>
+											</div>
+
+											<div class="flex flex-col items-center gap-3">
+												<p class="text-gray-700">
+													<span
+														class="text-dark text-[32px] leading-[1.2] font-semibold md:text-4xl"
+													>
+														€ 
+													</span>
+													/ month
+												</p>
+											</div>
+										</div>
+
+										<!-- Buttons -->
+										<div class="space-y-3">
+											<a href="#" class="btn btn-secondary max-w-full">
+												Contact us
+											</a>
+										</div>
+
+										<!-- List -->
+										<ul class="space-y-3">
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													Tailored to your needs
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													Fully customizable scanning
+												</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">Scalable solutions</p>
+											</li>
+											<li class="flex items-center gap-2">
+												<img
+													src="./images/icons/list-check-icon-orange.svg"
+													alt="list check icon"
+												/>
+												<p class="text-sm text-gray-700">
+													Flexible pricing options
+												</p>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
+				<!-- [END] New Content -->
+
+				<!-- Partners -->
+				<section class="group light pt-0">
+					<div class="bg-blue-950 group-[.light]:bg-transparent">
+						<div class="container">
+							<p
+								class="text-center text-sm text-gray-200 group-[.light]:text-gray-600 md:text-base"
+							>
+								<strong>Trusted by Leading Companies:</strong>
+								Securing businesses across industries with actionable cyber risk
+								insights.
+							</p>
+						</div>
+
+						<div class="relative mt-6">
+							<!-- Left Gradient -->
+							<div
+								class="absolute top-1/2 left-0 z-10 h-[57px] w-20 -translate-y-1/2 bg-linear-(--left-slider-gradient) group-[.light]:hidden lg:w-[209px]"
+							></div>
+							<!-- Right Gradient -->
+							<div
+								class="absolute top-1/2 right-0 z-10 h-[57px] w-20 -translate-y-1/2 bg-linear-(--right-slider-gradient) group-[.light]:hidden lg:w-[209px]"
+							></div>
+							<!-- Slider main container -->
+							<div class="swiper partners-swiper">
+								<!-- Additional required wrapper -->
+								<div class="swiper-wrapper ease-linear!">
+									<!-- Slides -->
+									<div class="swiper-slide">
+										<img src="./images/home/partner-1.svg" alt="partner logo" />
+									</div>
+									<div class="swiper-slide">
+										<img src="./images/home/partner-2.svg" alt="partner logo" />
+									</div>
+									<div class="swiper-slide">
+										<img src="./images/home/partner-3.svg" alt="partner logo" />
+									</div>
+									<div class="swiper-slide">
+										<img src="./images/home/partner-4.svg" alt="partner logo" />
+									</div>
+									<div class="swiper-slide">
+										<img src="./images/home/partner-5.svg" alt="partner logo" />
+									</div>
+									<div class="swiper-slide">
+										<img src="./images/home/partner-6.svg" alt="partner logo" />
+									</div>
+									<div class="swiper-slide">
+										<img src="./images/home/partner-7.svg" alt="partner logo" />
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!--  What is Web Application Vulnerability Scanning? -->
+				<section>
+					<div class="container">
+						<div
+							class="mx-auto flex max-w-[1076px] flex-col gap-10 md:gap-20 lg:flex-row lg:items-center lg:justify-between"
+						>
+							<div class="shrink-0 md:max-w-[240px] lg:max-w-[277px]">
+								<img
+									src="./images/web-app-scanner/what-image.svg"
+									alt="image"
+								/>
+							</div>
+							<div class="flex w-full flex-col gap-10 lg:max-w-[710px]">
+								<!-- Section Header -->
+								<div class="mx-auto space-y-5">
+									<h2>What is Web Application Vulnerability Scanning?</h2>
+									<p class="text-base text-gray-700 md:text-lg">
+										Modern web applications are dynamic, complex—and often a
+										prime target for attackers. Catcher24’s Web App
+										Vulnerability Scanner continuously tests your applications
+										for critical security flaws like SQL injection, XSS, and
+										logic errors.
+									</p>
+
+									<p
+										class="border-l-2 border-l-orange-500 pl-3 text-base text-gray-700 md:text-lg"
+									>
+										No manual setup, no code reviews—just automated detection,
+										clear insights, and fast mitigation.
+									</p>
+								</div>
+
+								<!-- Buttons & Text -->
+								<div class="space-y-12">
+									<!-- Buttons -->
+									<div class="flex w-full flex-col gap-3 sm:flex-row">
+										<a href="#" class="btn btn-primary">Start Free Trial</a>
+										<a href="#" class="btn btn-secondary">See It in Action</a>
+									</div>
+									<p class="text-base font-semibold text-gray-500">
+										Covers the OWASP Top 10 risks and beyond — so you stay
+										protected where it matters most.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- Divider -->
+				<div class="flex justify-center">
+					<picture>
+						<source
+							media="(min-width: 768px)"
+							srcset="./images/home/divider.svg"
+						/>
+						<source
+							media="(max-width: 767px)"
+							srcset="./images/home/divider-mob.svg"
+						/>
+						<img src="./images/home/divider.svg" alt="divider" />
+					</picture>
+				</div>
+
+				<!-- Customer Success Stories -->
+				<section>
+					<div class="container">
+						<div>
+							<!-- Section Header -->
+							<div class="mx-auto max-w-[790px] space-y-5">
+								<h2 class="text-center">Customer Success Stories</h2>
+								<p class="text-center text-base text-gray-700 md:text-lg">
+									While Catcher’s self-service tool offers powerful
+									vulnerability scanning, select advanced integrations are only
+									available with our managed service through trusted partners.
+								</p>
+							</div>
+
+							<!-- Slider main container -->
+							<div class="swiper success-stories-swiper mt-14 xl:mt-20">
+								<!-- Additional required wrapper -->
+								<div class="swiper-wrapper">
+									<!-- Slides -->
+									<div class="swiper-slide">
+										<div
+											class="flex flex-col gap-6 rounded-lg border border-gray-200 bg-blue-50 p-6 md:flex-row lg:gap-10 xl:gap-12"
+										>
+											<!-- Left Side -->
+											<div class="flex flex-col">
+												<img
+													class="max-w-fit"
+													src="./images/web-app-scanner/slide-logo.png"
+													alt="slide logo"
+												/>
+
+												<p
+													class="mt-7 text-xl leading-[1.2] font-medium text-gray-950 lg:text-2xl"
+												>
+													Real-world businesses trust Catcher24 to protect their
+													digital infrastructure. See how we helped Jonatan
+													identify critical vulnerabilities and strengthen their
+													cybersecurity posture.
+												</p>
+
+												<a
+													href="#"
+													class="btn btn-link group mt-12 hidden max-w-fit md:flex"
+												>
+													Learn More
+													<svg
+														xmlns="http://www.w3.org/2000/svg"
+														width="16"
+														height="16"
+														viewBox="0 0 16 16"
+														fill="none"
+													>
+														<path
+															class="transition-colors group-hover:fill-orange-400 group-active:fill-orange-700"
+															fill-rule="evenodd"
+															clip-rule="evenodd"
+															d="M6 4.5C5.72386 4.5 5.5 4.27614 5.5 4C5.5 3.72386 5.72386 3.5 6 3.5H12C12.2761 3.5 12.5 3.72386 12.5 4V10C12.5 10.2761 12.2761 10.5 12 10.5C11.7239 10.5 11.5 10.2761 11.5 10V5.20711L4.35355 12.3536C4.15829 12.5488 3.84171 12.5488 3.64645 12.3536C3.45118 12.1583 3.45118 11.8417 3.64645 11.6464L10.7929 4.5H6Z"
+															fill="#E05E16"
+														/>
+													</svg>
+												</a>
+											</div>
+
+											<!-- Right Side -->
+											<div
+												class="flex w-full flex-col xl:max-w-[524px] xl:shrink-0"
+											>
+												<div
+													class="flex h-full flex-col rounded border border-gray-200 bg-white p-6"
+												>
+													<p class="font-medium text-gray-950">
+														“Catcher’s External Vulnerability Scanner has been a
+														game changer for us. We can quickly identify risks
+														and resolve them before they become problems.”
+													</p>
+
+													<div
+														class="mt-auto flex items-center justify-between gap-3 pt-5"
+													>
+														<div class="space-y-1">
+															<p class="font-medium">Jonatan Broine</p>
+															<p class="text-sm text-gray-600">
+																Lead of Tech Team
+															</p>
+														</div>
+														<div class="size-[42px] overflow-hidden rounded">
+															<img
+																src="./images/web-app-scanner/review-avatar.png"
+																alt="avatar image"
+															/>
+														</div>
+													</div>
+												</div>
+
+												<a
+													href="#"
+													class="btn btn-link group mt-6 flex max-w-fit md:hidden"
+												>
+													Learn More
+													<svg
+														xmlns="http://www.w3.org/2000/svg"
+														width="16"
+														height="16"
+														viewBox="0 0 16 16"
+														fill="none"
+													>
+														<path
+															class="transition-colors group-hover:fill-orange-400 group-active:fill-orange-700"
+															fill-rule="evenodd"
+															clip-rule="evenodd"
+															d="M6 4.5C5.72386 4.5 5.5 4.27614 5.5 4C5.5 3.72386 5.72386 3.5 6 3.5H12C12.2761 3.5 12.5 3.72386 12.5 4V10C12.5 10.2761 12.2761 10.5 12 10.5C11.7239 10.5 11.5 10.2761 11.5 10V5.20711L4.35355 12.3536C4.15829 12.5488 3.84171 12.5488 3.64645 12.3536C3.45118 12.1583 3.45118 11.8417 3.64645 11.6464L10.7929 4.5H6Z"
+															fill="#E05E16"
+														/>
+													</svg>
+												</a>
+											</div>
+										</div>
+									</div>
+
+									<div class="swiper-slide">
+										<div
+											class="flex flex-col gap-6 rounded-lg border border-gray-200 bg-blue-50 p-6 md:flex-row lg:gap-10 xl:gap-12"
+										>
+											<!-- Left Side -->
+											<div class="flex flex-col">
+												<img
+													class="max-w-fit"
+													src="./images/web-app-scanner/slide-logo.png"
+													alt="slide logo"
+												/>
+
+												<p
+													class="mt-7 text-xl leading-[1.2] font-medium text-gray-950 lg:text-2xl"
+												>
+													Real-world businesses trust Catcher24 to protect their
+													digital infrastructure. See how we helped Jonatan
+													identify critical vulnerabilities and strengthen their
+													cybersecurity posture.
+												</p>
+
+												<a
+													href="#"
+													class="btn btn-link group mt-12 hidden max-w-fit md:flex"
+												>
+													Learn More
+													<svg
+														xmlns="http://www.w3.org/2000/svg"
+														width="16"
+														height="16"
+														viewBox="0 0 16 16"
+														fill="none"
+													>
+														<path
+															class="transition-colors group-hover:fill-orange-400 group-active:fill-orange-700"
+															fill-rule="evenodd"
+															clip-rule="evenodd"
+															d="M6 4.5C5.72386 4.5 5.5 4.27614 5.5 4C5.5 3.72386 5.72386 3.5 6 3.5H12C12.2761 3.5 12.5 3.72386 12.5 4V10C12.5 10.2761 12.2761 10.5 12 10.5C11.7239 10.5 11.5 10.2761 11.5 10V5.20711L4.35355 12.3536C4.15829 12.5488 3.84171 12.5488 3.64645 12.3536C3.45118 12.1583 3.45118 11.8417 3.64645 11.6464L10.7929 4.5H6Z"
+															fill="#E05E16"
+														/>
+													</svg>
+												</a>
+											</div>
+
+											<!-- Right Side -->
+											<div class="flex flex-col">
+												<div
+													class="flex h-full flex-col rounded border border-gray-200 bg-white p-6"
+												>
+													<p class="font-medium text-gray-950">
+														“Catcher’s External Vulnerability Scanner has been a
+														game changer for us. We can quickly identify risks
+														and resolve them before they become problems.”
+													</p>
+
+													<div
+														class="mt-auto flex items-center justify-between gap-3 pt-5"
+													>
+														<div class="space-y-1">
+															<p class="font-medium">Jonatan Broine</p>
+															<p class="text-sm text-gray-600">
+																Lead of Tech Team
+															</p>
+														</div>
+														<div class="size-[42px] overflow-hidden rounded">
+															<img
+																src="./images/web-app-scanner/review-avatar.png"
+																alt="avatar image"
+															/>
+														</div>
+													</div>
+												</div>
+
+												<a
+													href="#"
+													class="btn btn-link group mt-6 flex max-w-fit md:hidden"
+												>
+													Learn More
+													<svg
+														xmlns="http://www.w3.org/2000/svg"
+														width="16"
+														height="16"
+														viewBox="0 0 16 16"
+														fill="none"
+													>
+														<path
+															class="transition-colors group-hover:fill-orange-400 group-active:fill-orange-700"
+															fill-rule="evenodd"
+															clip-rule="evenodd"
+															d="M6 4.5C5.72386 4.5 5.5 4.27614 5.5 4C5.5 3.72386 5.72386 3.5 6 3.5H12C12.2761 3.5 12.5 3.72386 12.5 4V10C12.5 10.2761 12.2761 10.5 12 10.5C11.7239 10.5 11.5 10.2761 11.5 10V5.20711L4.35355 12.3536C4.15829 12.5488 3.84171 12.5488 3.64645 12.3536C3.45118 12.1583 3.45118 11.8417 3.64645 11.6464L10.7929 4.5H6Z"
+															fill="#E05E16"
+														/>
+													</svg>
+												</a>
+											</div>
+										</div>
+									</div>
+
+									<div class="swiper-slide">
+										<div
+											class="flex flex-col gap-6 rounded-lg border border-gray-200 bg-blue-50 p-6 md:flex-row lg:gap-10 xl:gap-12"
+										>
+											<!-- Left Side -->
+											<div class="flex flex-col">
+												<img
+													class="max-w-fit"
+													src="./images/web-app-scanner/slide-logo.png"
+													alt="slide logo"
+												/>
+
+												<p
+													class="mt-7 text-xl leading-[1.2] font-medium text-gray-950 lg:text-2xl"
+												>
+													Real-world businesses trust Catcher24 to protect their
+													digital infrastructure. See how we helped Jonatan
+													identify critical vulnerabilities and strengthen their
+													cybersecurity posture.
+												</p>
+
+												<a
+													href="#"
+													class="btn btn-link group mt-12 hidden max-w-fit md:flex"
+												>
+													Learn More
+													<svg
+														xmlns="http://www.w3.org/2000/svg"
+														width="16"
+														height="16"
+														viewBox="0 0 16 16"
+														fill="none"
+													>
+														<path
+															class="transition-colors group-hover:fill-orange-400 group-active:fill-orange-700"
+															fill-rule="evenodd"
+															clip-rule="evenodd"
+															d="M6 4.5C5.72386 4.5 5.5 4.27614 5.5 4C5.5 3.72386 5.72386 3.5 6 3.5H12C12.2761 3.5 12.5 3.72386 12.5 4V10C12.5 10.2761 12.2761 10.5 12 10.5C11.7239 10.5 11.5 10.2761 11.5 10V5.20711L4.35355 12.3536C4.15829 12.5488 3.84171 12.5488 3.64645 12.3536C3.45118 12.1583 3.45118 11.8417 3.64645 11.6464L10.7929 4.5H6Z"
+															fill="#E05E16"
+														/>
+													</svg>
+												</a>
+											</div>
+
+											<!-- Right Side -->
+											<div class="flex flex-col">
+												<div
+													class="flex h-full flex-col rounded border border-gray-200 bg-white p-6"
+												>
+													<p class="font-medium text-gray-950">
+														“Catcher’s External Vulnerability Scanner has been a
+														game changer for us. We can quickly identify risks
+														and resolve them before they become problems.”
+													</p>
+
+													<div
+														class="mt-auto flex items-center justify-between gap-3 pt-5"
+													>
+														<div class="space-y-1">
+															<p class="font-medium">Jonatan Broine</p>
+															<p class="text-sm text-gray-600">
+																Lead of Tech Team
+															</p>
+														</div>
+														<div class="size-[42px] overflow-hidden rounded">
+															<img
+																src="./images/web-app-scanner/review-avatar.png"
+																alt="avatar image"
+															/>
+														</div>
+													</div>
+												</div>
+
+												<a
+													href="#"
+													class="btn btn-link group mt-6 flex max-w-fit md:hidden"
+												>
+													Learn More
+													<svg
+														xmlns="http://www.w3.org/2000/svg"
+														width="16"
+														height="16"
+														viewBox="0 0 16 16"
+														fill="none"
+													>
+														<path
+															class="transition-colors group-hover:fill-orange-400 group-active:fill-orange-700"
+															fill-rule="evenodd"
+															clip-rule="evenodd"
+															d="M6 4.5C5.72386 4.5 5.5 4.27614 5.5 4C5.5 3.72386 5.72386 3.5 6 3.5H12C12.2761 3.5 12.5 3.72386 12.5 4V10C12.5 10.2761 12.2761 10.5 12 10.5C11.7239 10.5 11.5 10.2761 11.5 10V5.20711L4.35355 12.3536C4.15829 12.5488 3.84171 12.5488 3.64645 12.3536C3.45118 12.1583 3.45118 11.8417 3.64645 11.6464L10.7929 4.5H6Z"
+															fill="#E05E16"
+														/>
+													</svg>
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<!-- Pagination & Buttons -->
+								<div
+									class="mx-auto mt-12 flex max-w-fit items-center justify-center gap-10"
+								>
+									<button
+										class="success-stories-btn-prev flex size-10 cursor-pointer items-center justify-center"
+									>
+										<svg
+											xmlns="http://www.w3.org/2000/svg"
+											width="24"
+											height="24"
+											viewBox="0 0 24 24"
+											fill="none"
+										>
+											<path
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M10.5303 5.46967C10.8232 5.76256 10.8232 6.23744 10.5303 6.53033L5.81066 11.25H20C20.4142 11.25 20.75 11.5858 20.75 12C20.75 12.4142 20.4142 12.75 20 12.75H5.81066L10.5303 17.4697C10.8232 17.7626 10.8232 18.2374 10.5303 18.5303C10.2374 18.8232 9.76256 18.8232 9.46967 18.5303L3.46967 12.5303C3.17678 12.2374 3.17678 11.7626 3.46967 11.4697L9.46967 5.46967C9.76256 5.17678 10.2374 5.17678 10.5303 5.46967Z"
+												fill="#121212"
+											/>
+										</svg>
+									</button>
+									<div
+										class="success-stories-swiper-pagination max-w-fit"
+									></div>
+									<button
+										class="success-stories-btn-next flex size-10 cursor-pointer items-center justify-center"
+									>
+										<svg
+											xmlns="http://www.w3.org/2000/svg"
+											width="24"
+											height="24"
+											viewBox="0 0 24 24"
+											fill="none"
+										>
+											<path
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M13.4697 5.46967C13.7626 5.17678 14.2374 5.17678 14.5303 5.46967L20.5303 11.4697C20.8232 11.7626 20.8232 12.2374 20.5303 12.5303L14.5303 18.5303C14.2374 18.8232 13.7626 18.8232 13.4697 18.5303C13.1768 18.2374 13.1768 17.7626 13.4697 17.4697L18.1893 12.75H4C3.58579 12.75 3.25 12.4142 3.25 12C3.25 11.5858 3.58579 11.25 4 11.25H18.1893L13.4697 6.53033C13.1768 6.23744 13.1768 5.76256 13.4697 5.46967Z"
+												fill="#121212"
+											/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- Divider -->
+				<div class="flex justify-center">
+					<picture>
+						<source
+							media="(min-width: 768px)"
+							srcset="./images/home/divider.svg"
+						/>
+						<source
+							media="(max-width: 767px)"
+							srcset="./images/home/divider-mob.svg"
+						/>
+						<img src="./images/home/divider.svg" alt="divider" />
+					</picture>
+				</div>
+
+				<!-- Trusted Partners -->
+				<section>
+					<div class="container">
+						<!-- Section Header -->
+						<div class="mx-auto max-w-[784px] space-y-5">
+							<h2 class="text-center">Our Trusted Partners</h2>
+							<p class="text-center text-base text-gray-700 md:text-lg">
+								Available with Managed Services via Catcher24 Certified Partners
+							</p>
+						</div>
+
+						<!-- Grid -->
+						<div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+							<!-- Item -->
+							<div
+								class="shadow-card space-y-20 rounded-lg border border-gray-100 p-6"
+							>
+								<img
+									src="./images/home/partner-logo-1.png"
+									alt="partner logo"
+								/>
+
+								<div>
+									<!-- Banner -->
+									<div
+										class="bg-orange-25 flex max-w-fit items-center rounded-sm border border-orange-200 px-3 py-1"
+									>
+										<p class="text-center text-sm font-medium text-orange-700">
+											Partner Integration
+										</p>
+									</div>
+
+									<h3 class="mt-6 md:text-2xl">Phishing Simulations</h3>
+									<p class="mt-3 text-gray-700">
+										Integrate phishing campaigns and security awareness training
+										with Phished
+									</p>
+								</div>
+							</div>
+
+							<!-- Item -->
+							<div
+								class="shadow-card space-y-20 rounded-lg border border-gray-100 p-6"
+							>
+								<img
+									src="./images/home/partner-logo-2.png"
+									alt="partner logo"
+								/>
+
+								<div>
+									<!-- Banner -->
+									<div
+										class="bg-orange-25 flex max-w-fit items-center rounded-sm border border-orange-200 px-3 py-1"
+									>
+										<p class="text-center text-sm font-medium text-orange-700">
+											Partner Integration
+										</p>
+									</div>
+
+									<h3 class="mt-6 md:text-2xl">Endpoint Protection</h3>
+									<p class="mt-3 text-gray-700">
+										Extend your security with endpoint protection through ESET.
+									</p>
+								</div>
+							</div>
+
+							<!-- Item -->
+							<div
+								class="shadow-card space-y-20 rounded-lg border border-gray-100 p-6 md:col-span-2 lg:col-span-1"
+							>
+								<img
+									src="./images/home/partner-logo-3.png"
+									alt="partner logo"
+								/>
+
+								<div>
+									<!-- Banner -->
+									<div
+										class="bg-orange-25 flex max-w-fit items-center rounded-sm border border-orange-200 px-3 py-1"
+									>
+										<p class="text-center text-sm font-medium text-orange-700">
+											Partner Integration
+										</p>
+									</div>
+
+									<h3 class="mt-6 md:text-2xl">Data Backup</h3>
+									<p class="mt-3 text-gray-700">
+										Secure your data with VEEAM's reliable backup solutions.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<!-- Button -->
+						<div class="mt-12 flex justify-center">
+							<a
+								href="#"
+								class="btn btn-secondary w-full max-w-full sm:max-w-fit"
+							>
+								Discover All Partners
+							</a>
+						</div>
+					</div>
+				</section>
+
+				<!-- FAQ -->
+				<section class="bg-blue-950">
+					<div class="container">
+						<div>
+							<!-- Section Header -->
+							<div class="mx-auto space-y-5">
+								<h2 class="text-center text-white">Common Questions</h2>
+							</div>
+
+							<!-- [START] HTML Accordion -->
+							<div class="mt-14 grid gap-6">
+								<!-- Accrodion Item -->
+								<div
+									class="accordion-item group grid cursor-pointer flex-col rounded-lg border border-blue-400"
+								>
+									<!-- Accrodion Trigger -->
+									<div
+										class="accordion-trigger flex w-full items-center justify-between gap-8 overflow-hidden p-6"
+									>
+										<span
+											class="text-xl leading-[1.2] font-semibold text-white lg:text-2xl"
+										>
+											How often should I scan my endpoints?
+										</span>
+										<!-- Icon -->
+										<div
+											class="flex transition-transform duration-300 group-[.active]:rotate-45"
+										>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="24"
+												height="25"
+												viewBox="0 0 24 25"
+												fill="none"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M12 2.5C12.3682 2.5 12.6667 2.79848 12.6667 3.16667V11.8333H21.3333C21.7015 11.8333 22 12.1318 22 12.5C22 12.8682 21.7015 13.1667 21.3333 13.1667H12.6667V21.8333C12.6667 22.2015 12.3682 22.5 12 22.5C11.6318 22.5 11.3333 22.2015 11.3333 21.8333V13.1667H2.66667C2.29848 13.1667 2 12.8682 2 12.5C2 12.1318 2.29848 11.8333 2.66667 11.8333H11.3333V3.16667C11.3333 2.79848 11.6318 2.5 12 2.5Z"
+													fill="white"
+												/>
+											</svg>
+										</div>
+									</div>
+
+									<!-- Accrodion Content -->
+									<div
+										class="accordion-content grid grid-rows-[0fr] transition-all duration-500 group-[.active]:grid-rows-[1fr]"
+									>
+										<div class="overflow-hidden">
+											<p class="p-6 pt-0 text-gray-200 lg:text-lg">
+												We recommend scheduling scans at regular intervals, at
+												least once a month, with real-time notifications for any
+												new vulnerabilities that arise.
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- Accrodion Item -->
+								<div
+									class="accordion-item group grid cursor-pointer flex-col rounded-lg border border-blue-400"
+								>
+									<!-- Accrodion Trigger -->
+									<div
+										class="accordion-trigger flex w-full items-center justify-between gap-8 overflow-hidden p-6"
+									>
+										<span
+											class="text-xl leading-[1.2] font-semibold text-white lg:text-2xl"
+										>
+											What’s the difference between external and internal
+											vulnerability scanning?
+										</span>
+										<!-- Icon -->
+										<div
+											class="flex transition-transform duration-300 group-[.active]:rotate-45"
+										>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="24"
+												height="25"
+												viewBox="0 0 24 25"
+												fill="none"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M12 2.5C12.3682 2.5 12.6667 2.79848 12.6667 3.16667V11.8333H21.3333C21.7015 11.8333 22 12.1318 22 12.5C22 12.8682 21.7015 13.1667 21.3333 13.1667H12.6667V21.8333C12.6667 22.2015 12.3682 22.5 12 22.5C11.6318 22.5 11.3333 22.2015 11.3333 21.8333V13.1667H2.66667C2.29848 13.1667 2 12.8682 2 12.5C2 12.1318 2.29848 11.8333 2.66667 11.8333H11.3333V3.16667C11.3333 2.79848 11.6318 2.5 12 2.5Z"
+													fill="white"
+												/>
+											</svg>
+										</div>
+									</div>
+
+									<!-- Accrodion Content -->
+									<div
+										class="accordion-content grid grid-rows-[0fr] transition-all duration-500 group-[.active]:grid-rows-[1fr]"
+									>
+										<div class="overflow-hidden">
+											<p class="p-6 pt-0 text-gray-200 lg:text-lg">
+												We recommend scheduling scans at regular intervals, at
+												least once a month, with real-time notifications for any
+												new vulnerabilities that arise.
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- Accrodion Item -->
+								<div
+									class="accordion-item group grid cursor-pointer flex-col rounded-lg border border-blue-400"
+								>
+									<!-- Accrodion Trigger -->
+									<div
+										class="accordion-trigger flex w-full items-center justify-between gap-8 overflow-hidden p-6"
+									>
+										<span
+											class="text-xl leading-[1.2] font-semibold text-white lg:text-2xl"
+										>
+											Can I scan both external endpoints and web applications?
+										</span>
+										<!-- Icon -->
+										<div
+											class="flex transition-transform duration-300 group-[.active]:rotate-45"
+										>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="24"
+												height="25"
+												viewBox="0 0 24 25"
+												fill="none"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M12 2.5C12.3682 2.5 12.6667 2.79848 12.6667 3.16667V11.8333H21.3333C21.7015 11.8333 22 12.1318 22 12.5C22 12.8682 21.7015 13.1667 21.3333 13.1667H12.6667V21.8333C12.6667 22.2015 12.3682 22.5 12 22.5C11.6318 22.5 11.3333 22.2015 11.3333 21.8333V13.1667H2.66667C2.29848 13.1667 2 12.8682 2 12.5C2 12.1318 2.29848 11.8333 2.66667 11.8333H11.3333V3.16667C11.3333 2.79848 11.6318 2.5 12 2.5Z"
+													fill="white"
+												/>
+											</svg>
+										</div>
+									</div>
+
+									<!-- Accrodion Content -->
+									<div
+										class="accordion-content grid grid-rows-[0fr] transition-all duration-500 group-[.active]:grid-rows-[1fr]"
+									>
+										<div class="overflow-hidden">
+											<p class="p-6 pt-0 text-gray-200 lg:text-lg">
+												We recommend scheduling scans at regular intervals, at
+												least once a month, with real-time notifications for any
+												new vulnerabilities that arise.
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- Accrodion Item -->
+								<div
+									class="accordion-item group grid cursor-pointer flex-col rounded-lg border border-blue-400"
+								>
+									<!-- Accrodion Trigger -->
+									<div
+										class="accordion-trigger flex w-full items-center justify-between gap-8 overflow-hidden p-6"
+									>
+										<span
+											class="text-xl leading-[1.2] font-semibold text-white lg:text-2xl"
+										>
+											Should I start with external vulnerability scanning or web
+											application scanning?
+										</span>
+										<!-- Icon -->
+										<div
+											class="flex transition-transform duration-300 group-[.active]:rotate-45"
+										>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="24"
+												height="25"
+												viewBox="0 0 24 25"
+												fill="none"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M12 2.5C12.3682 2.5 12.6667 2.79848 12.6667 3.16667V11.8333H21.3333C21.7015 11.8333 22 12.1318 22 12.5C22 12.8682 21.7015 13.1667 21.3333 13.1667H12.6667V21.8333C12.6667 22.2015 12.3682 22.5 12 22.5C11.6318 22.5 11.3333 22.2015 11.3333 21.8333V13.1667H2.66667C2.29848 13.1667 2 12.8682 2 12.5C2 12.1318 2.29848 11.8333 2.66667 11.8333H11.3333V3.16667C11.3333 2.79848 11.6318 2.5 12 2.5Z"
+													fill="white"
+												/>
+											</svg>
+										</div>
+									</div>
+
+									<!-- Accrodion Content -->
+									<div
+										class="accordion-content grid grid-rows-[0fr] transition-all duration-500 group-[.active]:grid-rows-[1fr]"
+									>
+										<div class="overflow-hidden">
+											<p class="p-6 pt-0 text-gray-200 lg:text-lg">
+												We recommend scheduling scans at regular intervals, at
+												least once a month, with real-time notifications for any
+												new vulnerabilities that arise.
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- Accrodion Item -->
+								<div
+									class="accordion-item group grid cursor-pointer flex-col rounded-lg border border-blue-400"
+								>
+									<!-- Accrodion Trigger -->
+									<div
+										class="accordion-trigger flex w-full items-center justify-between gap-8 overflow-hidden p-6"
+									>
+										<span
+											class="text-xl leading-[1.2] font-semibold text-white lg:text-2xl"
+										>
+											Can I scan behind a web app login?
+										</span>
+										<!-- Icon -->
+										<div
+											class="flex transition-transform duration-300 group-[.active]:rotate-45"
+										>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="24"
+												height="25"
+												viewBox="0 0 24 25"
+												fill="none"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M12 2.5C12.3682 2.5 12.6667 2.79848 12.6667 3.16667V11.8333H21.3333C21.7015 11.8333 22 12.1318 22 12.5C22 12.8682 21.7015 13.1667 21.3333 13.1667H12.6667V21.8333C12.6667 22.2015 12.3682 22.5 12 22.5C11.6318 22.5 11.3333 22.2015 11.3333 21.8333V13.1667H2.66667C2.29848 13.1667 2 12.8682 2 12.5C2 12.1318 2.29848 11.8333 2.66667 11.8333H11.3333V3.16667C11.3333 2.79848 11.6318 2.5 12 2.5Z"
+													fill="white"
+												/>
+											</svg>
+										</div>
+									</div>
+
+									<!-- Accrodion Content -->
+									<div
+										class="accordion-content grid grid-rows-[0fr] transition-all duration-500 group-[.active]:grid-rows-[1fr]"
+									>
+										<div class="overflow-hidden">
+											<p class="p-6 pt-0 text-gray-200 lg:text-lg">
+												We recommend scheduling scans at regular intervals, at
+												least once a month, with real-time notifications for any
+												new vulnerabilities that arise.
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- Accrodion Item -->
+								<div
+									class="accordion-item group grid cursor-pointer flex-col rounded-lg border border-blue-400"
+								>
+									<!-- Accrodion Trigger -->
+									<div
+										class="accordion-trigger flex w-full items-center justify-between gap-8 overflow-hidden p-6"
+									>
+										<span
+											class="text-xl leading-[1.2] font-semibold text-white lg:text-2xl"
+										>
+											How do emerging threat scans work?
+										</span>
+										<!-- Icon -->
+										<div
+											class="flex transition-transform duration-300 group-[.active]:rotate-45"
+										>
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												width="24"
+												height="25"
+												viewBox="0 0 24 25"
+												fill="none"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M12 2.5C12.3682 2.5 12.6667 2.79848 12.6667 3.16667V11.8333H21.3333C21.7015 11.8333 22 12.1318 22 12.5C22 12.8682 21.7015 13.1667 21.3333 13.1667H12.6667V21.8333C12.6667 22.2015 12.3682 22.5 12 22.5C11.6318 22.5 11.3333 22.2015 11.3333 21.8333V13.1667H2.66667C2.29848 13.1667 2 12.8682 2 12.5C2 12.1318 2.29848 11.8333 2.66667 11.8333H11.3333V3.16667C11.3333 2.79848 11.6318 2.5 12 2.5Z"
+													fill="white"
+												/>
+											</svg>
+										</div>
+									</div>
+
+									<!-- Accrodion Content -->
+									<div
+										class="accordion-content grid grid-rows-[0fr] transition-all duration-500 group-[.active]:grid-rows-[1fr]"
+									>
+										<div class="overflow-hidden">
+											<p class="p-6 pt-0 text-gray-200 lg:text-lg">
+												We recommend scheduling scans at regular intervals, at
+												least once a month, with real-time notifications for any
+												new vulnerabilities that arise.
+											</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<!-- [END] HTML Accordion -->
+
+							<!-- Button -->
+							<div class="mt-14 flex justify-center">
+								<a
+									href="#"
+									class="btn btn-secondary-white w-full max-w-full sm:max-w-fit"
+								>
+									Contact Us
+								</a>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- Stay Informed -->
+				<section>
+					<div class="container">
+						<!-- Section Header -->
+						<div class="mx-auto max-w-[540px] space-y-5">
+							<h2 class="text-center">Stay Informed</h2>
+							<p class="text-center text-base text-gray-700 md:text-lg">
+								Get the latest insights on cybersecurity trends, threat
+								intelligence, and best practices to keep your business
+								protected.
+							</p>
+						</div>
+
+						<!-- Grid -->
+						<div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+							<!-- Item -->
+							<a
+								href="#"
+								class="shadow-card rounded-lg border border-gray-100 p-6"
+							>
+								<div class="overflow-hidden rounded-sm">
+									<img
+										class="h-auto w-full max-w-full"
+										src="./images/home/informed-1.png"
+										alt="image"
+									/>
+								</div>
+
+								<div class="mt-4 flex items-center justify-between gap-5">
+									<p class="text-sm text-gray-500">Emily Carter</p>
+									<p class="text-sm text-gray-500">Jan 06, 2025</p>
+								</div>
+
+								<h3 class="mt-6 md:text-2xl">
+									5 Biggest Cyber Threats Businesses Face in 2024 - How to Stop
+									Them?
+								</h3>
+							</a>
+
+							<!-- Item -->
+							<a
+								href="#"
+								class="shadow-card rounded-lg border border-gray-100 p-6"
+							>
+								<div class="overflow-hidden rounded-sm">
+									<img
+										class="h-auto w-full max-w-full"
+										src="./images/home/informed-2.png"
+										alt="image"
+									/>
+								</div>
+
+								<div class="mt-4 flex items-center justify-between gap-5">
+									<p class="text-sm text-gray-500">Sophia Reynolds</p>
+									<p class="text-sm text-gray-500">Feb 12, 2025</p>
+								</div>
+
+								<h3 class="mt-6 md:text-2xl">
+									The Future of Automated Security: How AI is Changing Cyber
+									Defense
+								</h3>
+							</a>
+
+							<!-- Item -->
+							<a
+								href="#"
+								class="shadow-card rounded-lg border border-gray-100 p-6 md:col-span-2 lg:col-span-1"
+							>
+								<div class="overflow-hidden rounded-sm">
+									<img
+										class="h-auto w-full max-w-full"
+										src="./images/home/informed-3.png"
+										alt="image"
+									/>
+								</div>
+
+								<div class="mt-4 flex items-center justify-between gap-5">
+									<p class="text-sm text-gray-500">James Mitchell</p>
+									<p class="text-sm text-gray-500">Dec 24, 2024</p>
+								</div>
+
+								<h3 class="mt-6 md:text-2xl">
+									Why Phishing Attacks Are Evolving - And What Your Team Needs
+									to Know
+								</h3>
+							</a>
+						</div>
+
+						<!-- Button -->
+						<div class="mt-12 flex justify-center">
+							<a
+								href="#"
+								class="btn btn-secondary w-full max-w-full sm:max-w-fit"
+							>
+								Read the Blog
+							</a>
+						</div>
+					</div>
+				</section>
+
+				<!-- Divider -->
+				<div class="flex justify-center">
+					<picture>
+						<source
+							media="(min-width: 768px)"
+							srcset="./images/home/divider.svg"
+						/>
+						<source
+							media="(max-width: 767px)"
+							srcset="./images/home/divider-mob.svg"
+						/>
+						<img src="./images/home/divider.svg" alt="divider" />
+					</picture>
+				</div>
+
+				<!-- CTA -->
+				<section class="pb-0">
+					<div class="container">
+						<div
+							class="relative z-0 flex flex-col gap-12 overflow-hidden rounded-lg bg-blue-100 p-6 md:flex-row md:items-center md:justify-between md:p-12"
+						>
+							<!-- Mobile Vector -->
+							<img
+								class="absolute bottom-0 left-0 -z-10 md:hidden"
+								src="./images/home/cta-vector-mob.svg"
+								alt="vector"
+							/>
+							<!-- Desktop Vector -->
+							<img
+								class="absolute top-0 right-0 bottom-0 -z-10 hidden h-auto w-full max-w-[700px] md:block"
+								src="./images/home/cta-vector-desktop.png"
+								alt="vector"
+							/>
+
+							<!-- Left Side -->
+							<div class="w-full max-w-[656px]">
+								<!-- Section Header -->
+								<div class="mx-auto space-y-5 md:mx-0">
+									<h2 class="text-center md:text-left">Stay Secure Forever</h2>
+									<p class="text-center text-base md:text-left md:text-lg">
+										Start your free trial today — and see what Catcher24 finds.
+										No credit card required. No complicated setup. Just real
+										insight into your real risks.
+									</p>
+								</div>
+
+								<!-- Buttons -->
+								<div class="mt-8 flex flex-col gap-3 md:flex-row">
+									<a href="#" class="btn btn-primary">Try for Free</a>
+									<a href="#" class="btn btn-secondary">Learn More</a>
+								</div>
+							</div>
+
+							<!-- Right Side -->
+							<div>
+								<img
+									class="h-auto w-full max-w-[154px] md:max-w-[256px]"
+									src="./images/home/logo-big.svg"
+									alt="logo"
+								/>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+
+			<!-- Footer -->
+			<footer class="mt-[60px] bg-blue-950 pt-12 pb-8 md:mt-20">
+				<div class="container">
+					<div class="flex items-center justify-between gap-5">
+						<a href="#">
+							<img
+								class="w-[216px]"
+								src="./images/global/logo.png"
+								alt="logo"
+							/>
+						</a>
+
+						<a
+							href="#top"
+							class="group flex size-11 shrink-0 items-center justify-center"
+						>
+							<svg
+								width="43"
+								height="41"
+								viewBox="0 0 43 41"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									class="transition-transform group-hover:-translate-y-[2px]"
+									fill-rule="evenodd"
+									clip-rule="evenodd"
+									d="M21.4697 11.9697C21.7626 11.6768 22.2374 11.6768 22.5303 11.9697L28.5303 17.9697C28.8232 18.2626 28.8232 18.7374 28.5303 19.0303C28.2374 19.3232 27.7626 19.3232 27.4697 19.0303L22.75 14.3107L22.75 28.5C22.75 28.9142 22.4142 29.25 22 29.25C21.5858 29.25 21.25 28.9142 21.25 28.5L21.25 14.3107L16.5303 19.0303C16.2374 19.3232 15.7626 19.3232 15.4697 19.0303C15.1768 18.7374 15.1768 18.2626 15.4697 17.9697L21.4697 11.9697Z"
+									fill="#EF7A24"
+								/>
+								<path
+									d="M28.9033 1C32.1968 1.0001 35.808 1.01 38.4932 2.26074C39.8145 2.87623 40.8941 3.78592 41.5977 5.1416C42.3046 6.5039 42.6555 8.36234 42.4336 10.9121L42.4326 10.9248V10.9365C42.2087 16.6443 39.9624 24.0632 36.4727 29.9922C34.7294 32.954 32.6897 35.5196 30.4619 37.3115C28.2352 39.1025 25.8477 40.0998 23.3887 39.9922L23.3711 39.9912L23.3525 39.9922C18.3985 40.1389 12.8198 36.9882 8.38086 32.3789C4.08643 27.9197 0.96782 22.2065 0.542969 17.0742L0.510742 16.5791C0.380085 13.9095 1.50008 11.6106 3.44141 9.64062C5.3904 7.6629 8.1497 6.03651 11.2275 4.74805C17.0005 2.33137 23.7742 1.1517 28.0762 1.01367L28.9033 1Z"
+									stroke="#EF7A24"
+								/>
+							</svg>
+						</a>
+					</div>
+
+					<div class="mt-8 md:flex md:justify-between md:gap-5">
+						<div class="w-full md:max-w-[317px]">
+							<div class="space-y-2">
+								<p class="text-xs text-gray-200">
+									Subscribe to our newsletter and get the latest news about
+									security analytics
+								</p>
+
+								<form action="#" class="flex w-full gap-2">
+									<input
+										class="flex w-full rounded-sm border border-gray-200 p-2 text-sm text-white placeholder:text-gray-200"
+										type="email"
+										placeholder="Email"
+									/>
+									<button
+										type="submit"
+										class="cursor-pointer rounded-sm border border-gray-200 bg-gray-200 px-4 py-2 transition-colors hover:border-white hover:bg-white"
+									>
+										Send
+									</button>
+								</form>
+							</div>
+
+							<div class="mt-10 flex w-full items-start justify-between">
+								<div class="space-y-3">
+									<a class="block text-sm text-white" href="tel:+31880240000">
+										Phone: +31 88 024 0000
+									</a>
+									<p class="text-sm text-white">Prinsengracht 530H</p>
+									<p class="text-sm text-white">1017 KJ Amsterdam</p>
+									<p class="text-sm text-white">Netherlands</p>
+								</div>
+								<!-- Select -->
+								<div class="relative flex justify-between gap-1">
+									<div
+										id="lang-select"
+										class="group/select select-trigger flex cursor-pointer items-center justify-between gap-1 transition duration-300 ease-in-out"
+									>
+										<!-- Label -->
+										<span
+											id="lang-select-selected-option"
+											class="text-sm text-gray-200 group-[.open]/select:text-white"
+										>
+											English
+										</span>
+
+										<!-- Icon -->
+										<div class="select-arrow-icon">
+											<svg
+												class="transition-transform group-[.open]/select:rotate-180"
+												xmlns="http://www.w3.org/2000/svg"
+												width="16"
+												height="16"
+												viewBox="0 0 16 16"
+												fill="none"
+											>
+												<path
+													fill-rule="evenodd"
+													clip-rule="evenodd"
+													d="M2.95375 5.67461C3.13347 5.46495 3.44912 5.44067 3.65878 5.62038L8.00005 9.34147L12.3413 5.62038C12.551 5.44067 12.8666 5.46495 13.0463 5.67461C13.2261 5.88428 13.2018 6.19993 12.9921 6.37964L8.32545 10.3796C8.1382 10.5401 7.8619 10.5401 7.67465 10.3796L3.00799 6.37964C2.79832 6.19993 2.77404 5.88428 2.95375 5.67461Z"
+													fill="#D1D1D1"
+													class="group-[.open]/select:fill-white"
+												/>
+											</svg>
+										</div>
+									</div>
+									<div
+										id="lang-select-options"
+										class="absolute top-full z-10 hidden min-w-[60px] transform overflow-hidden rounded-sm border border-gray-100 bg-white transition-all duration-300 ease-in-out"
+									>
+										<ul class="grid">
+											<li
+												class="option text-dark cursor-pointer px-2 py-1 text-center text-sm font-medium hover:bg-blue-50"
+											>
+												English
+											</li>
+											<li
+												class="option text-dark cursor-pointer px-2 py-1 text-center text-sm font-medium hover:bg-blue-50"
+											>
+												French
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div
+							class="mt-[60px] grid grid-cols-2 justify-between gap-x-5 gap-y-12 md:mt-0 md:max-w-[780px] lg:flex lg:flex-wrap lg:gap-0"
+						>
+							<div class="space-y-5 lg:space-y-6">
+								<p class="text-lg font-semibold text-white">Why Catcher24?</p>
+								<nav>
+									<ul class="space-y-4">
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Product Demo
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Pricing
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Partner Add-ons
+											</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+
+							<div class="space-y-5 lg:w-[231px] lg:space-y-6">
+								<p class="text-lg font-semibold text-white">How It Works</p>
+								<nav>
+									<ul class="space-y-4">
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Catcher24 Scanner
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Catcher24 Dashboard
+											</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+
+							<div
+								class="col-span-2 space-y-5 lg:order-5 lg:col-span-1 lg:-mt-[71px] lg:ml-[204px] lg:w-[231px] lg:space-y-6"
+							>
+								<p class="text-lg font-semibold text-white">What You Get</p>
+								<nav>
+									<ul class="space-y-4">
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												External Vulnerability Scanner
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Web application Vulnerability Scanner
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Reporting & Compliance
+											</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+
+							<div class="space-y-5 lg:space-y-6">
+								<p class="text-lg font-semibold text-white">Resources</p>
+								<nav>
+									<ul class="space-y-4">
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Blog
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Case Studies
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												About us
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Contact us
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Support
+											</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+
+							<div class="space-y-5 lg:order-3 lg:space-y-6">
+								<p class="text-lg font-semibold text-white">Legal</p>
+								<nav>
+									<ul class="space-y-4">
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Privacy Policy
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Website Terms of Use
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Terms & Conditions
+											</a>
+										</li>
+										<li>
+											<a
+												href="#"
+												class="text-base text-gray-200 transition-colors hover:text-white md:text-sm"
+											>
+												Cookie Preferences
+											</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+						</div>
+					</div>
+
+					<p class="pt-14 text-center text-xs text-gray-300">
+						Copyright © 2025 Catcher24 B.V. | All rights reserved.
+					</p>
+				</div>
+			</footer>
+		</div>
+
+		<!-- Libs -->
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+		<!-- Custom JS -->
+		<script src="./js/main.js"></script>
+	</body>
+</html>
